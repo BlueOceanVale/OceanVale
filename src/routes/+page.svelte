@@ -1,32 +1,64 @@
-<main>
-	<section>
-		<!--Nav-->
+<script lang="ts">
+	import './layout.css';
+</script>
+
+<main class="min-h-screen bg-white">
+	<section class="flex w-full flex-row items-center justify-between">
+		<a href="/" class="mt-2 ml-8 text-lg">Ocean</a>
+
+		<div class="mt-2 mr-4 flex gap-4 text-lg">
+			<a href="#projects"> Work </a>
+			<a href="#about"> About </a>
+			<a href="https://github.com/BlueOceanVale"> Github </a>
+		</div>
 	</section>
 
-	<section>
-		<!--Hero-->
-		<h1>Hey I'm Ocean</h1>
+	<section id="hero" class="px-8 py-20">
+		<h1 class="mb-5 text-5xl font-bold text-blue-900">Hey, I'm Ocean</h1>
 
-		<p>I build software, turn ideas into things people use, and learn as I go.</p>
+		<p class="mb-10 max-w-xl text-lg text-slate-600">
+			I build software, turn ideas into things people use, and learn as I go.
+		</p>
 
-		<a class="no-underline" href="#projects">View my work</a>
-		<a class="no-underline" href="https://github.com/BlueOceanVale">My Github</a>
+		<div class="flex gap-3">
+			<a
+				class="rounded-xl border border-slate-200 bg-white px-4 py-2 no-underline shadow-sm"
+				href="#projects"
+			>
+				View my work
+			</a>
+
+			<a
+				class="rounded-xl bg-cyan-600 px-4 py-2 text-white no-underline"
+				href="https://github.com/BlueOceanVale"
+			>
+				GitHub
+			</a>
+		</div>
 	</section>
 
-	<section>
-		<!--Projects-->
-		<h2>Selected Work</h2>
+	<section id="projects">
+		<h2 class="mb-8 ml-8 text-3xl font-bold text-blue-900">Selected Work</h2>
 
-		<ul>
-			<li>Stratum</li>
-			<li>CoachOS</li>
-			<li>AeroZap</li>
-		</ul>
+		<div class="grid gap-5 px-8 md:grid-cols-3">
+			<div class="rounded-2xl border border-blue-100 bg-blue-50 p-6">
+				<h3 class="mb-2 text-xl font-semibold text-blue-900">Stratum</h3>
+				<p class="text-sm text-slate-600">
+					A collaboration platform for workspaces, projects, tasks and teams.
+				</p>
+			</div>
+
+			<div class="rounded-2xl border border-cyan-100 bg-cyan-50 p-6">
+				<h3 class="mb-2 text-xl font-semibold text-cyan-900">CoachOS</h3>
+				<p class="text-sm text-slate-600">A platform for students and teachers.</p>
+			</div>
+
+			<div class="rounded-2xl border border-green-100 bg-green-50 p-6">
+				<h3 class="mb-2 text-xl font-semibold text-green-900">AeroZap</h3>
+				<p class="text-sm text-slate-600">A privacy-focused media and metadata cleaning app.</p>
+			</div>
+		</div>
 	</section>
 
-	<section></section>
-
-	<section></section>
-
-	<section></section>
+	<section id="about"></section>
 </main>
