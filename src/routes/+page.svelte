@@ -16,8 +16,12 @@
 	<section id="hero" class="px-8 py-20">
 		<h1 class="mb-5 text-5xl font-bold text-blue-900">Hey, I'm Ocean</h1>
 
-		<p class="mb-10 max-w-xl text-lg text-slate-600">
+		<p class="mb-5 max-w-xl text-lg text-slate-600">
 			I build software, turn ideas into things people use, and learn as I go.
+		</p>
+
+		<p class="mb-10 max-w-xl text-lg text-slate-600">
+			Currently: Rust · Svelte · TypeScript · PostgreSQL · Tauri
 		</p>
 
 		<div class="flex gap-3">
@@ -46,16 +50,31 @@
 				<p class="text-sm text-slate-600">
 					A collaboration platform for workspaces, projects, tasks and teams.
 				</p>
+				<p class="mb-10 text-sm text-slate-600">Rust · Svelte · Axum · PostgreSQL</p>
+				<a href="https://stratum-io.vercel.app" class="text-semibold no-underline">Live Demo ·</a>
+				<a href="https://github.com/BlueOceanVale/Stratum" class="text-semibold no-underline">
+					Github Repo</a
+				>
 			</div>
 
 			<div class="rounded-2xl border border-cyan-100 bg-cyan-50 p-6">
-				<h3 class="mb-2 text-xl font-semibold text-cyan-900">CoachOS</h3>
-				<p class="text-sm text-slate-600">A platform for students and teachers.</p>
+				<div class="mb-2 flex flex-row gap-2">
+					<h3 class="text-xl font-semibold text-cyan-900">CoachOS</h3>
+					<p class="text-sm text-slate-600">(A collaborated project)</p>
+				</div>
+				<p class="text-sm text-slate-600">A platform for students and teachers. In Development</p>
+				<p class="mb-10 text-sm text-slate-600">My Stack: Rust · Axum · PostgreSQL</p>
+
+				<a href="https://github.com/acemaster-gh/tution-coachos" class="text-semibold no-underline"
+					>GitHub Repo</a
+				>
 			</div>
 
 			<div class="rounded-2xl border border-green-100 bg-green-50 p-6">
 				<h3 class="mb-2 text-xl font-semibold text-green-900">AeroZap</h3>
-				<p class="text-sm text-slate-600">A privacy-focused media and metadata cleaning app.</p>
+				<p class="text-sm text-slate-600">
+					A privacy-focused media and metadata cleaning app. In Development
+				</p>
 			</div>
 		</div>
 	</section>
