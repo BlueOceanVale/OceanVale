@@ -42,7 +42,7 @@
 	</section>
 
 	<section id="projects">
-		<h2 class="mb-8 ml-8 text-3xl font-bold text-blue-900">My Work</h2>
+		<h2 class="mb-8 ml-8 text-3xl font-bold text-blue-900">My Projects</h2>
 
 		<div class="grid gap-5 px-8 md:grid-cols-3">
 			<!-- Stratum -->
@@ -57,14 +57,16 @@
 
 				<div class="flex gap-4">
 					<a href="https://stratum-io.vercel.app" class="font-semibold text-blue-900 no-underline">
-						Live Demo →
+						Live Demo
 					</a>
+
+					<p>|</p>
 
 					<a
 						href="https://github.com/BlueOceanVale/Stratum"
 						class="font-semibold text-blue-900 no-underline"
 					>
-						GitHub →
+						GitHub
 					</a>
 				</div>
 			</div>
@@ -86,7 +88,7 @@
 					href="https://github.com/acemaster-gh/tution-coachos"
 					class="font-semibold text-cyan-900 no-underline"
 				>
-					GitHub →
+					GitHub
 				</a>
 			</div>
 
@@ -116,10 +118,10 @@
 		</p>
 
 		<p><strong>I work with:</strong> Rust · Svelte · TypeScript · PostgreSQL · Tauri</p>
-		<p><strong>Projects:</strong> Stratum · CoachOS · AeroZap</p>
+		<p><strong>Projects:</strong> Stratum · CoachOS · Barrel · AeroZap</p>
 		<p>
 			<strong>Email:</strong>
-			<a href="mailto:mygmail@gmail.com">mygmail@gmail.com</a>
+			<a href="mailto:bluecloudyriver@gmail.com">bluecloudyriver@gmail.com</a>
 		</p>
 	</section>
 </main>
