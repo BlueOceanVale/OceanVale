@@ -3,6 +3,7 @@
 </script>
 
 <main class="min-h-screen bg-white">
+	<!--Nav-->
 	<section class="flex w-full flex-row items-center justify-between">
 		<a href="/" class="mt-2 ml-8 text-lg">Ocean</a>
 
@@ -13,6 +14,7 @@
 		</div>
 	</section>
 
+	<!--Hero-->
 	<section id="hero" class="px-8 py-20">
 		<h1 class="mb-5 text-5xl font-bold text-blue-900">Hey, I'm Ocean</h1>
 
@@ -41,6 +43,7 @@
 		</div>
 	</section>
 
+	<!--Projects-->
 	<section id="projects">
 		<h2 class="mb-8 ml-8 text-3xl font-bold text-blue-900">My Projects</h2>
 
@@ -107,10 +110,11 @@
 		</div>
 	</section>
 
+	<!--About-->
 	<section class="mt-16 ml-8 max-w-2xl" id="about">
 		<h2 class="mb-8 text-3xl font-bold text-blue-900">About</h2>
 
-		<p class="mb-3 font-semibold">Hey there, I'm Ocean, an 18-year-old developer from Hyderabad.</p>
+		<p class="mb-3 font-semibold">Hey there, I'm Ocean, a developer from Hyderabad.</p>
 
 		<p class="mb-5">
 			I love building products that people use, tinkering with software, and exploring my other
