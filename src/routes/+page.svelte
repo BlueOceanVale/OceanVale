@@ -15,6 +15,7 @@
 			<a href="#work">Work</a>
 			<a href="#about">About</a>
 			<a href="#contact">Contact</a>
+			<a href="/resume">Resume</a>
 			<a href="https://github.com/BlueOceanVale">Github</a>
 		</div>
 	</section>
@@ -34,7 +35,7 @@
 			</a>
 
 			<a
-				class="rounded-xl bg-cyan-600 px-5 py-2 text-lg text-white no-underline transition-transform duration-300 ease-in-out hover:scale-105"
+				class="rounded-xl bg-cyan-600 px-5 py-2 text-lg text-white no-underline shadow-[2px_2px_4px_rgba(0,0,0,0.08)] transition-transform duration-300 ease-in-out hover:scale-105"
 				href="https://github.com/BlueOceanVale"
 			>
 				GitHub
