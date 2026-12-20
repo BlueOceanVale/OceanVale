@@ -46,7 +46,7 @@
 		<div class="mt-10 flex gap-5">
 			<a
 				class="rounded-xl border border-slate-200 bg-white px-5 py-2 text-lg no-underline shadow-[2px_2px_4px_rgba(0,0,0,0.08)] transition-transform duration-300 ease-in-out hover:scale-105"
-				href="#work"
+				href="/work"
 			>
 				View my work
 			</a>
